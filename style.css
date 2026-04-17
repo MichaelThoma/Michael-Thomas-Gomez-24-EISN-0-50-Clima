@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at 10% 30%, #0a0f1e, #03060c);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+}
+
+/* Título Neon */
+.neon-title {
+    font-size: 3rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #00f2ff, #4d00ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 8px rgba(0, 242, 255, 0.6);
+    letter-spacing: 2px;
+}
+
+/* Input estilo neón oscuro + texto blanco brillante */
+.neon-input {
+    background-color: #0a0f1e !important;
+    border: 2px solid #00e0ff !important;
+    color: #ffffff !important;
+    font-weight: 500;
+    box-shadow: 0 0 8px rgba(0, 224, 255, 0.4);
+    transition: all 0.2s ease;
+}
+
+.neon-input:focus {
+    background-color: #111827 !important;
+    border-color: #ff00cc !important;
+    box-shadow: 0 0 15px #ff00cc, 0 0 5px #00e0ff;
+    color: #fff;
+    outline: none;
+}
+
+.neon-input::placeholder {
+    color: #cccccc !important;
+    font-weight: 400;
+}
+
+/* Botón Neon */
+.btn-neon {
+    background: linear-gradient(95deg, #00c6ff, #0072ff);
+    border: none;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 0 12px #0072ff;
+    transition: 0.2s;
+}
+
+.btn-neon:hover {
+    background: linear-gradient(95deg, #00a1e0, #005fcc);
+    box-shadow: 0 0 20px #00c6ff;
+    transform: scale(1.02);
+    color: white;
+}
+
+/* Tarjetas de clima - fondo negro con detalles neón */
+.card-clima {
+    background: #0b0e17cc;
+    backdrop-filter: blur(12px);
+    border: 1px solid #00ffff66;
+    border-radius: 28px;
+    color: white;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 20px rgba(0, 255, 255, 0.15);
+}
+
+.card-clima:hover {
+    transform: translateY(-6px);
+    border-color: #ff44ee;
+    box-shadow: 0 0 24px #00ffff99;
+}
+
+/* Texto dentro de tarjetas */
+.city-name {
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #fff, #aaf0ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.temp-number {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 0 0 6px cyan;
+}
+
+.description {
+    font-size: 1.2rem;
+    text-transform: capitalize;
+    font-weight: 500;
+    color: #ddddff;
+}
+
+/* Botón cerrar */
+.btn-close-neon {
+    background: transparent;
+    border: 1px solid #ff3366;
+    color: #ff6699;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    padding: 4px 12px;
+    transition: 0.2s;
+}
+
+.btn-close-neon:hover {
+    background: #ff3366;
+    color: black;
+    border-color: white;
+    box-shadow: 0 0 10px #ff3366;
+}
+
+/* Scroll y responsivo */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0f1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00ffff;
+    border-radius: 10px;
+}
